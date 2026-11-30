@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:33:13.428Z",
+  "generatedAt": "2026-11-30T06:04:58.700Z",
   "target": 5000,
   "actualJobs": 5000,
   "targetReached": true,
@@ -7,56 +7,56 @@
   "sources": {
     "Arbeitnow": {
       "ok": true,
-      "fetched": 3193,
-      "durationMs": 7618,
+      "fetched": 3631,
+      "durationMs": 7548,
       "error": null
     },
     "RemoteOK": {
       "ok": true,
       "fetched": 100,
-      "durationMs": 586,
+      "durationMs": 494,
       "error": null
     },
     "Lever": {
       "ok": true,
-      "fetched": 271,
-      "durationMs": 122491,
+      "fetched": 269,
+      "durationMs": 155403,
       "error": null
     },
     "Greenhouse": {
       "ok": true,
-      "fetched": 6674,
-      "durationMs": 62488,
+      "fetched": 6702,
+      "durationMs": 95095,
       "error": null
     },
     "Recruitee": {
       "ok": true,
       "fetched": 1,
-      "durationMs": 72791,
+      "durationMs": 69202,
       "error": null
     },
     "Breezy": {
       "ok": true,
       "fetched": 0,
-      "durationMs": 89710,
+      "durationMs": 88963,
       "error": null
     },
     "RSS": {
       "ok": true,
       "fetched": 316,
-      "durationMs": 47393,
+      "durationMs": 46671,
       "error": null
     },
     "Remotive": {
       "ok": true,
       "fetched": 16,
-      "durationMs": 657,
+      "durationMs": 663,
       "error": null
     },
     "NCS": {
       "ok": true,
       "fetched": 0,
-      "durationMs": 3949,
+      "durationMs": 3687,
       "error": null
     },
     "IndianAPI": {
